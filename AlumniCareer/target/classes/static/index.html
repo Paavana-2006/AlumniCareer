@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Alumni Career Pathing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔹 Navbar -->
+<div class="navbar">
+    <h2>Alumni Career Pathing</h2>
+    <div>
+        <button onclick="goToDashboard()">Dashboard</button>
+        <button onclick="goToAlumni()">Alumni</button>
+        <button onclick="goToBookings()">Bookings</button>
+		<button onclick="goToViewBookings()">View Bookings</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<!-- 🔹 Main Content -->
+<div class="container">
+
+    <h1 id="welcome">Alumni Network</h1>
+    <p>Explore career paths from alumni guidance</p>
+	
+	<div class="cards">
+    <!-- 🔹 Row 1 -->
+    <div class="card">
+        <h3>Career Connect</h3>
+        <p>Connect with alumni for career guidance</p>
+        <button onclick="goToDashboard()">Try Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Alumni Bridge</h3>
+        <p>Bridge students with industry professionals</p>
+        <button onclick="goToAlumni()">Explore</button>
+    </div>
+
+    <!-- 🔹 Row 2 -->
+    <div class="card">
+        <h3>Mentor Hub</h3>
+        <p>Schedule one-to-one mentorship</p>
+        <button onclick="goToBookings()">Book Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Career Compass</h3>
+        <p>Find the right career path</p>
+        <button onclick="goToViewBookings()">View</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

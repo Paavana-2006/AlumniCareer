@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bookings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<!-- 🔹 Navbar -->
+	<div class="navbar">
+	    <h2>Alumni Career Pathing</h2>
+	    <div>
+	        <button onclick="goToDashboard()">Dashboard</button>
+	        <button onclick="goToAlumni()">Alumni</button>
+	        <button onclick="goToBookings()">Bookings</button>
+	        <button onclick="goToViewBookings()">View Bookings</button>
+	        <button onclick="logout()">Logout</button>
+	    </div>
+	</div>
+
+<div class="container">
+    <div class="card">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="text" id="alumni" placeholder="Alumni Name">
+        <input type="datetime-local" id="date">
+
+        <button onclick="bookSession()">Book</button>
+
+        <p id="msg"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

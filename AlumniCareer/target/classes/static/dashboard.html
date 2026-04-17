@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 🔥 Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- 🔹 Navbar -->
+<div class="navbar">
+    <h2>Student Dashboard</h2>
+    <button onclick="window.location.href='index.html'">Home</button>
+</div>
+
+<!-- 🔹 Main Container -->
+<div class="container">
+
+    <!-- 🔹 Recommendation -->
+    <div class="card">
+        <h3>Career Recommendation</h3>
+
+        <input type="text" id="skills" placeholder="Enter skills (Java, AI, Web)">
+        <button onclick="getRecommendation()">Get Career</button>
+
+        <p id="result"></p>
+    </div>
+
+    <!-- 🔹 Career Path -->
+    <div class="card">
+        <h3>Career Path</h3>
+        <div id="path"></div>
+    </div>
+
+    <!-- 🔥 Career Chart -->
+    <div class="card">
+        <h3>Career Growth Chart</h3>
+        <canvas id="careerChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
